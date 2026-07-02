@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Session 6 - Homework 5</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <form class="ms-5 me-5">
+      <div class="display-3 text-center">Thêm Sách Mới</div>
+      <div class="mb-3">
+        <label for="book-name" class="form-label">Tên sách</label>
+        <input
+          type="text"
+          class="form-control"
+          id="book-name"
+          aria-describedby="bookName"
+          placeholder="Nhập tên sách..."
+        />
+      </div>
+      <div class="mb-3">
+        <label for="author" class="form-label">Tác giả</label>
+        <input
+          type="text"
+          class="form-control"
+          id="author"
+          placeholder="Nhập tên tác giả..."
+        />
+      </div>
+      <div class="mb-4">
+        <label for="genre" class="form-label">Thể loại</label>
+        <select class="form-select" id="genre" aria-label="Select genre">
+          <option selected>Chọn thể loại...</option>
+          <option value="1">One</option>
+          <option value="2">Two</option>
+          <option value="3">Three</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary container-fluid">
+        Thêm sách
+      </button>
+    </form>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
